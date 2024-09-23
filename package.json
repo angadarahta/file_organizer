@@ -1,0 +1,14 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "Automatically organize files by extension",
+  "main": "fileOrganizer.js",
+  "scripts": {
+    "organize": "node fileOrganizer.js",
+    "samples": "node createSampleFiles.js",
+    "start": "node fileOrganizer.js"
+  },
+  "keywords": ["file", "organization", "automation"],
+  "author": "File Organizer",
+  "license": "MIT"
+}
